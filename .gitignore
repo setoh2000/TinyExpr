@@ -1,0 +1,10 @@
+# Build output
+tests/run_tests
+
+# macOS
+.DS_Store
+
+# Editor
+.vscode/
+*.swp
+*.swo
